@@ -38,6 +38,7 @@ Empirical study of **LLMs vs. SAST** for detecting usage-level **JWT vulnerabili
 
 | Project | What it does |
 |---|---|
+| [**Janus**](https://github.com/harshitp1971/janus) ⭐ | AI-assisted, human-in-the-loop **auth / OAuth / API / web** security assessment engine — dual-account (A/B) diffing, 52 detectors, 105 knowledge signatures, 28-rule exploit-chain correlation, SARIF/HTML reports |
 | [**ai-assisted-burp-extension**](https://github.com/harshitp1971/ai-assisted-burp-extension) | Burp Suite extension that uses an LLM (Claude) to analyze proxied HTTP traffic in real time and surface findings in a dedicated tab |
 | [**secure-ci-pipeline**](https://github.com/harshitp1971/secure-ci-pipeline) | DevSecOps CI/CD gate: Semgrep, Trivy, pip-audit and OWASP ZAP feed a Python policy gate that blocks merges on High/Critical findings |
 | [**subsense**](https://github.com/harshitp1971/subsense) | Subdomain enumeration + DNS vulnerability discovery (takeover, AXFR, DNSSEC walk, email-auth gaps) for authorized testing |
@@ -62,6 +63,15 @@ Empirical study of **LLMs vs. SAST** for detecting usage-level **JWT vulnerabili
 
 **Security:** Web/API pentesting · Secure code review · Threat modeling · SAST/DAST · Recon & OSINT · JWT / auth flaws · DevSecOps
 **Certification:** Google Cybersecurity Professional Certificate
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=harshitp1971&show_icons=true&hide_border=true&theme=tokyonight" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitp1971&layout=compact&hide_border=true&theme=tokyonight" />
+</p>
 
 ---
 
