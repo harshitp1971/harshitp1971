@@ -66,15 +66,6 @@ Empirical study of **LLMs vs. SAST** for detecting usage-level **JWT vulnerabili
 
 ---
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=harshitp1971&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitp1971&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
-
----
-
 ## 🌱 Currently
 
 - 🤖 Exploring **AI / LLM security** and AI red-teaming
